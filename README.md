@@ -10,7 +10,7 @@ Repositório do desafio de projeto da DIO com a planilha **`Projeto Simulador - 
 - **Projeções de património e dividendos em 2, 5, 10, 20 e 30 anos:** `Simulador!A20:D24`
 - **Divisão do aporte mensal por tipo de FII conforme o perfil:** `Simulador!C30:D36` (com total conferido em `C36` e `D36`)
 
-## Como `VF` (`FV`) e `PROCV` (`VLOOKUP`) entram nos cálculos
+## Como `VF` (`FV`) e `PROCV` entram nos cálculos
 - **Património (`FV`):** calcula o valor futuro dos aportes mensais (`=FV(Taxa_mensal,Qtd_Ano*12,-Aporte)` em `D16` e `=FV($D$15,$A20*12,-$D$13)` nos cenários).
 - **Dividendos:** multiplica o património estimado pelo rendimento da carteira (`Patrimonio*Rendimento_Carteira` em `D17` e `C20*Rendimento_Carteira` nos cenários).
 - **Alocação por perfil (`VLOOKUP`):** combina perfil e segmento (`$C$26&"-"&$B30`) para buscar o percentual em `Suporte!A:D` e multiplica pelo valor mensal em `C27`.
